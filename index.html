@@ -1,14 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
     <title>Anujviswakarma-dev</title>
 </head>
+
 <body>
-    <h1>This is my portfolio.
-        <br>
-        Anuj Vishwakarma
-    </h1>
+    <div class="container-fluid">
+        <!-- navbar start -->
+        <nav>
+            <div class="row py-3">
+                <div class="col-sm-3 text-end">
+                    <a href="#"><img src="img/logo.png" alt="logo"
+                            style="height: 70px;" class="img-fluid"></a>
+                </div>
+                <div class="col-sm-7">
+                    <ul class="d-flex flex-row justify-content-end align-items-center gap-4">
+                        <li class="navlink"><a href="#Hero">Home</a></li>
+                        <li class="navlink"><a href="#about">About</a></li>
+                        <li class="navlink"><a href="#skill">Skill</a></li>
+                        <li class="navlink"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- navbar end -->
+        <!-- hero section start -->
+        <div class="row hero">
+            <section id="Hero" class="col-sm-10 mx-auto">
+                <div class="row">
+                    <div class="col-sm-6 d-flex justify-content-center align-items-center">
+                        <img src="img/anuj.jpg" alt="profile" class="img-fluid img-thumbnail" style="height: 50%;">
+                    </div>
+                    <div class="col-sm-6 d-flex flex-column justify-content-center">
+                        <h2>
+                            Hello, I'm
+                        </h2>
+                        <h1 class="pt-3">
+                            Anuj Vishwakarma
+                        </h1>
+                        <h3 class="pt-2">
+                            <a href="#" style="text-decoration: none;">Frontend Developer</a>
+                        </h3>
+                        <p style="font-size: 22px;">I create responsive and user-friendly websites using HTML, CSS,
+                            Bootstrap and JavaScript.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- hero section end -->
+         <!-- about section start -->
+        <div class="row about py-5">
+            <section id="#about">
+                <div class="col-sm-12 text-center">
+                    <h1 class="py-4">About Me</h1>
+                    <p class="para">I am a passionate Frontend Developer who enjoys building responsive, attractive and
+                        user-friendly websites.</p>
+                    <p class="para">I am currently learning Python and Django to become a Full Stack Developer.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+    <!-- about section end -->
+     <!-- skills section start -->
+      <div class="row skill">
+        <section id="#skill">
+
+                <div class="col-sm-10 mx-auto">
+                    <h1 class="py-4 text-center">Skills</h1>
+                </div>
+            </div>
+        </section>
+      </div>
+     <!-- skills section end -->
+    <script src="js/bootstrap.boundle.js"></script>
 </body>
+
 </html>
