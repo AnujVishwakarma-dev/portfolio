@@ -7,28 +7,57 @@
     <link rel="stylesheet" href="css/bootstrap.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Anujviswakarma-dev</title>
 </head>
 
 <body>
     <div class="container-fluid">
         <!-- navbar start -->
-        <nav>
-            <div class="row py-3">
+        <nav class="row navbar navbar-expand-lg sticky-top" style="background-color: black;">
+            <div class="container-fluid px-0">
+
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo.png" alt="logo" height="70">
+                </a>
+
+                <ul class="navbar-nav ms-auto gap-4">
+                    <li class="nav-item navlink">
+                        <a class="nav-link text-white" href="#Hero">Home</a>
+                    </li>
+                    <li class="nav-item navlink">
+                        <a class="nav-link text-white" href="#about">About</a>
+                    </li>
+                    <li class="nav-item navlink">
+                        <a class="nav-link text-white" href="#skill">Skill</a>
+                    </li>
+                    <li class="nav-item navlink">
+                        <a class="nav-link text-white" href="#project">Project</a>
+                    </li>
+                    <li class="nav-item navlink">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+            </div>
+        </nav>
+        <!-- <nav class="row navbar navbar-expand-lg bg-dark sticky-top">
+
                 <div class="col-sm-3 text-end">
-                    <a href="#"><img src="img/logo.png" alt="logo"
-                            style="height: 70px;" class="img-fluid"></a>
+                    <a href="#"><img src="img/logo.png" alt="logo" style="height: 70px;" class="img-fluid"></a>
                 </div>
-                <div class="col-sm-7">
-                    <ul class="d-flex flex-row justify-content-end align-items-center gap-4">
+                <div class="col-sm-7 d-flex align-items-center justify-content-end">
+                    <ul class="d-flex flex-row justify-content-end gap-4">
                         <li class="navlink"><a href="#Hero">Home</a></li>
                         <li class="navlink"><a href="#about">About</a></li>
                         <li class="navlink"><a href="#skill">Skill</a></li>
                         <li class="navlink"><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
-            </div>
-        </nav>
+            </nav> -->
+
         <!-- navbar end -->
         <!-- hero section start -->
         <div class="row hero">
@@ -54,9 +83,10 @@
             </section>
         </div>
         <!-- hero section end -->
-         <!-- about section start -->
+        <hr>
+        <!-- about section start -->
         <div class="row about py-5">
-            <section id="#about">
+            <section id="about">
                 <div class="col-sm-12 text-center">
                     <h1 class="py-4">About Me</h1>
                     <p class="para">I am a passionate Frontend Developer who enjoys building responsive, attractive and
@@ -65,20 +95,343 @@
                 </div>
             </section>
         </div>
-    </div>
-    <!-- about section end -->
-     <!-- skills section start -->
-      <div class="row skill">
-        <section id="#skill">
-
-                <div class="col-sm-10 mx-auto">
-                    <h1 class="py-4 text-center">Skills</h1>
+        <!-- about section end -->
+        <hr>
+        <!-- skills section start -->
+        <div class="row skill">
+            <section id="skill">
+                <div class="row m-0 text-center pt-3">
+                    <h1 class="text-decoration-underline mb-4">Skills</h1>
+                    <div class="col-sm-10 mx-auto">
+                        <div class="row d-flex flex-wrap" style="gap: 10px;">
+                            <div class="col shadow rounded-3">
+                                <img src="img/html.jpeg" class="img-fluid img-thumbnail shadow mb-3 mt-2 team" alt="">
+                                <h3>HTML</h3>
+                                <p class="">Uses for creating the structure of web page.</p>
+                            </div>
+                            <div class="col shadow rounded-3"><img src="img/css.png"
+                                    class="img-fluid img-thumbnail shadow mb-3 mt-2 team" alt="">
+                                <h3>CSS</h3>
+                                <p class="">Cascading Style Sheet</p>
+                            </div>
+                        </div>
+                        <div class="row d-flex flex-wrap mt-3" style="gap: 10px;">
+                            <div class="col shadow rounded-3">
+                                <img src="img/js.png" class="img-fluid img-thumbnail shadow mb-3 mt-2 team" alt="">
+                                <h3>JavaScript</h3>
+                                <p class="">Used to create a dynamic website</p>
+                            </div>
+                            <div class="col shadow rounded-3"><img src="img/python.png"
+                                    class="img-fluid img-thumbnail shadow mb-3 mt-2 team" alt="">
+                                <h3>Python</h3>
+                                <p class="">Used in Backend</p>
+                            </div>
+                            <div class="col shadow rounded-3"><img src="img/django.jpeg"
+                                    class="img-fluid img-thumbnail shadow mb-3 mt-2 team" alt="">
+                                <h3>Django</h3>
+                                <p class="">It is a framework of python</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </section>
-      </div>
-     <!-- skills section end -->
+                <div class="row py-4">
+                    <div class="col-sm-10 mx-auto text-center">
+                        <h1 class="text-decoration-underline mb-4 text-center">Skills</h1>
+                        <div class="row">
+                            <div class="col-sm-4">
+                                <h3>Technical Skills</h3>
+                                <ul style="list-style: none; font-size: 18px;">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>Python</li>
+                                    <li>PHP</li>
+                                    <li>Java</li>
+                                    <li>MySQL</li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-4">
+                                <h3>
+                                    Frameworks
+                                </h3>
+                                <ul style="list-style: none; font-size: 18px;">
+                                    <li>Bootstrap</li>
+                                    <li>Django</li>
+                                    <li>Wordpress</li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-4">
+                                <h3>Tools</h3>
+                                <ul style="list-style: none; font-size: 18px;">
+                                    <li>VS Code</li>
+                                    <li>Git & Github</li>
+                                    <li>Eclips</li>
+                                    <li>Ardunio</li>
+                                    <li>Browser</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- skills section end -->
+        <hr>
+        <!-- project section start -->
+        <div class="row pb-5">
+            <section id="project">
+                <div class="col-sm-10 text-center mx-auto">
+                    <div class="row">
+                        <div class="col-sm-10 mx-auto text-center">
+                            <h2 class="fw-bold text-decoration-underline py-5">Recent Work</h2>
+                            <p class="text-light pb-3 para">
+                                Solving user & business problems through clean and responsive web development.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- carosal start -->
+
+                    <!-- carosal end -->
+                    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+
+                                <div class="row g-4">
+
+                                    <div class="col-sm-6">
+
+                                        <div class="card h-100 shadow">
+
+                                            <img src="img/logo.png" class="card-img-top" alt="logo"
+                                                style="height:200px; object-fit:cover;">
+
+                                            <div class="card-body">
+
+                                                <h5 class="card-title">Portfolio</h5>
+
+                                                <p class="card-text">
+                                                    Modern responsive portfolio built with HTML, CSS,
+                                                    Bootstrap and JavaScript.
+                                                </p>
+
+                                                <a href="#" class="btn btn-success">
+                                                    Know More
+                                                </a>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="col-sm-6">
+
+                                        <div class="card h-100 shadow">
+
+                                            <img src="img/django.jpeg" class="card-img-top" alt="django"
+                                                style="height:200px; object-fit:cover;">
+
+                                            <div class="card-body">
+
+                                                <h5 class="card-title">
+                                                    Online Book Store
+                                                </h5>
+
+                                                <p class="card-text">
+                                                    Django based online bookstore with authentication and payment.
+                                                </p>
+
+                                                <a href="#" class="btn btn-success">
+                                                    Know More
+                                                </a>
+
+                                                <a href="#" class="btn btn-dark">
+                                                    GitHub
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- slider 2 -->
+                            <div class="carousel-item active">
+                                <div class="row g-4">
+                                    <div class="col-sm-6">
+                                        <div class="card h-100 shadow">
+                                            <img src="img/bootstrap.jpeg" class="card-img-top" alt="logo"
+                                                style="height:200px; object-fit:cover;">
+                                            <div class="card-body">
+                                                <h5 class="card-title">IIMM Ayodhya College website clone</h5>
+                                                <p class="card-text">
+                                                    Responsive Website built with HTML, CSS,
+                                                    Bootstrap and JavaScript.
+                                                </p>
+                                                <a href="#" class="btn btn-success">
+                                                    Know More
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="card h-100 shadow">
+                                            <img src="img/django.jpeg" class="card-img-top" alt="django"
+                                                style="height:200px; object-fit:cover;">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    SmarBuild Hub
+                                                </h5>
+                                                <p class="card-text">
+                                                    Django based constuction web application. This web application work
+                                                    for home Owner and contractor to find and build building, house,
+                                                    government projects.
+                                                </p>
+                                                <a href="#" class="btn btn-success">
+                                                    Know More
+                                                </a>
+                                                <a href="#" class="btn btn-dark">
+                                                    GitHub
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- slider 3 -->
+                            <div class="carousel-item active">
+                                <div class="row g-4">
+                                    <div class="col-sm-6">
+                                        <div class="card h-100 shadow">
+                                            <img src="img/1.png" class="card-img-top" alt="logo"
+                                                style="height:200px; object-fit:cover;">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Vineger and Jaggary</h5>
+                                                <p class="card-text">
+                                                    Responsive ecommerce related website built with HTML, CSS,
+                                                    Bootstrap and JavaScript.
+                                                </p>
+                                                <a href="#" class="btn btn-success">
+                                                    Know More
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="card h-100 shadow">
+                                            <img src="img/laptop.jpg" class="card-img-top" alt="django"
+                                                style="height:200px; object-fit:cover;">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    Amazon Product Page Clone
+                                                </h5>
+                                                <p class="card-text">
+                                                    This is a close of amazon product clone.
+                                                </p>
+                                                <a href="#" class="btn btn-success"> Know More</a>
+
+                                                <a href="#" class="btn btn-dark">GitHub</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- project section end -->
+        <hr>
+        <!-- contact section start -->
+        <div class="row pb-4">
+            <section id="contact">
+                <div class="col-sm-10 mx-auto mt-4">
+                    <div class="row">
+                        <div class="col-sm-8">
+                            <h1>Get In Touch</h1>
+                            <p class="para">Please note that all fields marked with an asterisk (*) are essential for
+                                processing your
+                                inquiry.</p>
+                            <form action="" method="get" class="form">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <label for="" class="py-2">Name <span class="red">*</span></label>
+                                        <input type="text" name="" id="" class="form-control" required>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="" class="py-2">Email <span class="red">*</span></label>
+                                        <input type="email" name="" id="" class="form-control" required>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="" class="py-2">Phone <span class="red">*</span></label>
+                                        <input type="number" name="" id="" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="" class="py-2">Message</label>
+                                    <textarea rows="5" name="text" id="" class="form-control"></textarea>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-sm-4">
+                            <h3 class="cleft">Contact Address</h3>
+                            <div class="row">
+                                <div class="col-sm-3 text-end" style="color: #19af8f;">
+                                    <i class="fa-solid fa-location-dot fa-2x"></i>
+                                </div>
+                                <div class="col-sm-9">
+                                    <p class="para"> Noida Sector 62, Rasoolpur Nawada
+                                        Noida,
+                                        Uttar Pradesh - 201318
+                                    </p>
+                                </div>
+                                <div class="col-sm-3 text-end mt-2" style="color: #19af8f;">
+                                    <i class="fa-solid fa-phone fa-2x"></i>
+                                </div>
+                                <div class="col-sm-9 mt-2">
+                                    <a href="tel:+919918780328" style="text-decoration: none; color: white;">
+                                        <h4>+91-9918780328</h4>
+                                    </a>
+                                </div>
+                                <div class="col-sm-3 text-end mt-3" style="color: #19af8f;">
+                                    <i class="fa-regular fa-envelope fa-2x"></i>
+                                </div>
+                                <div class="col-sm-9 mt-3">
+                                    <a href="mailto:av688395@gamil.com" style="text-decoration: none; color: white;">
+                                        <h4>av688395@gmail.com</h4>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                        <form>
+                            <button class="btn mt-3 px-3" style="color:white; background-color: #336c3f;">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- contact section end -->
+         <!-- footer start -->
+          <div class="row py-3 bg-dark">
+            <footer>
+                <div class="row">
+                        <div class="col-6">
+                            <p class="ps-5">© 2026 Made with ❤️ by Anuj Vishwakarma</p>
+                        </div>
+                        <div class="col-6 text-end pe-5" style="color: #19af8f;"><span style="color: white;">Fallow Us
+                                on:</span>
+                            <i class="fa-brands fa-square-facebook fa-2x"></i>
+                            <i class="fa-brands fa-x-twitter fa-2x"></i>
+                            <i class="fa-brands fa-square-instagram fa-2x"></i>
+                        </div>
+                    </div>
+            </footer>
+          </div>
+         <!-- footer end -->
+    </div>
+
     <script src="js/bootstrap.boundle.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>

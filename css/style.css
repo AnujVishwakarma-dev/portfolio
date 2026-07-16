@@ -3,6 +3,8 @@ body{
     margin: 0;
     font-family: sans-serif;
     color: white;
+    background: linear-gradient(150deg, #39462b, #112120, #0c2614, #27321a, #1e4f2e, #1f3432, #112120);
+
 }
 html {
     scroll-behavior: smooth;
@@ -21,12 +23,11 @@ nav .row{
     color: white;
 }
 .hero{
-    background: linear-gradient(150deg, #39462b, #112120, #0c2614, #27321a, #1e4f2e, #1f3432, #112120);
     color: white;
-    height: 85vh;
+    /* height: 85vh; */
 }
 .about{
-    background: linear-gradient(10deg, #226535, #292d22, #181515, #272525, #102727);
+    /* background: linear-gradient(10deg, #226535, #292d22, #181515, #272525, #102727); */
 }
 .para{
     font-size: 19px;
@@ -34,4 +35,24 @@ nav .row{
 }
 .skill{
     /* background: linear-gradient(150deg, #39462b, #112120, #0c2614, #27321a, #1e4f2e, #1f3432, #112120); */
+}
+
+.team {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.col
+{
+    transition: all 0.6s ease-in;
+    background-color: rgb(75, 101, 75);;
+}
+.col:hover
+{
+    transform: translateY(-15px);
+}
+.red
+{
+    color: red;
 }
