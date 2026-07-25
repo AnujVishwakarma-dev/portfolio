@@ -22,42 +22,36 @@
                 <a class="navbar-brand" href="#">
                     <img src="img/logo.png" alt="logo" height="70">
                 </a>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false"
+                    aria-label="Toggle navigation">
 
-                <ul class="navbar-nav ms-auto gap-4">
-                    <li class="nav-item navlink">
-                        <a class="nav-link text-white" href="#Hero">Home</a>
-                    </li>
-                    <li class="nav-item navlink">
-                        <a class="nav-link text-white" href="#about">About</a>
-                    </li>
-                    <li class="nav-item navlink">
-                        <a class="nav-link text-white" href="#skill">Skill</a>
-                    </li>
-                    <li class="nav-item navlink">
-                        <a class="nav-link text-white" href="#project">Project</a>
-                    </li>
-                    <li class="nav-item navlink">
-                        <a class="nav-link text-white" href="#contact">Contact</a>
-                    </li>
-                </ul>
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav ms-auto gap-4">
+                        <li class="nav-item navlink">
+                            <a class="nav-link text-white" href="#Hero">Home</a>
+                        </li>
+                        <li class="nav-item navlink">
+                            <a class="nav-link text-white" href="#about">About</a>
+                        </li>
+                        <li class="nav-item navlink">
+                            <a class="nav-link text-white" href="#skill">Skill</a>
+                        </li>
+                        <li class="nav-item navlink">
+                            <a class="nav-link text-white" href="#project">Project</a>
+                        </li>
+                        <li class="nav-item navlink">
+                            <a class="nav-link text-white" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
 
             </div>
         </nav>
-        <!-- <nav class="row navbar navbar-expand-lg bg-dark sticky-top">
-
-                <div class="col-sm-3 text-end">
-                    <a href="#"><img src="img/logo.png" alt="logo" style="height: 70px;" class="img-fluid"></a>
-                </div>
-                <div class="col-sm-7 d-flex align-items-center justify-content-end">
-                    <ul class="d-flex flex-row justify-content-end gap-4">
-                        <li class="navlink"><a href="#Hero">Home</a></li>
-                        <li class="navlink"><a href="#about">About</a></li>
-                        <li class="navlink"><a href="#skill">Skill</a></li>
-                        <li class="navlink"><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </nav> -->
-
         <!-- navbar end -->
         <!-- hero section start -->
         <div class="row hero">
@@ -74,7 +68,8 @@
                             Anuj Vishwakarma
                         </h1>
                         <h3 class="pt-2">
-                            <a href="#" style="text-decoration: none;">Frontend Developer</a>
+                            <!-- <a href="#" style="text-decoration: none;">Frontend Developer</a> -->
+                            <span style="color: rgb(86, 86, 235);" id="element"></span>
                         </h3>
                         <p style="font-size: 22px;">I create responsive and user-friendly websites using HTML, CSS,
                             Bootstrap and JavaScript.</p>
@@ -135,8 +130,7 @@
                     </div>
                 </div>
                 <div class="row py-4">
-                    <div class="col-sm-10 mx-auto text-center">
-                        <h1 class="text-decoration-underline mb-4 text-center">Skills</h1>
+                    <div class="col-sm-10 mx-auto">
                         <div class="row">
                             <div class="col-sm-4">
                                 <h3>Technical Skills</h3>
@@ -404,34 +398,44 @@
                             </div>
                         </div>
                         <form>
-                            <button class="btn mt-3 px-3" style="color:white; background-color: #336c3f;">Submit</button>
+                            <button class="btn mt-3 px-3"
+                                style="color:white; background-color: #336c3f;">Submit</button>
                         </form>
                     </div>
                 </div>
             </section>
         </div>
         <!-- contact section end -->
-         <!-- footer start -->
-          <div class="row py-3 bg-dark">
+        <!-- footer start -->
+        <div class="row py-3 bg-dark">
             <footer>
                 <div class="row">
-                        <div class="col-6">
-                            <p class="ps-5">© 2026 Made with ❤️ by Anuj Vishwakarma</p>
-                        </div>
-                        <div class="col-6 text-end pe-5" style="color: #19af8f;"><span style="color: white;">Fallow Us
-                                on:</span>
-                            <i class="fa-brands fa-square-facebook fa-2x"></i>
-                            <i class="fa-brands fa-x-twitter fa-2x"></i>
-                            <i class="fa-brands fa-square-instagram fa-2x"></i>
-                        </div>
+                    <div class="col-6">
+                        <p class="ps-5">© 2026 Made with ❤️ by Anuj Vishwakarma</p>
                     </div>
+                    <div class="col-6 text-end pe-5" style="color: #19af8f;"><span style="color: white;">Fallow Us
+                            on:</span>
+                            <a style="text-decoration: none; color: #19af8f;" href="https://www.facebook.com/anujkumar.lalit/" target="_blank"><i class="fa-brands fa-square-facebook fa-2x"></i></a>
+                        <a style="text-decoration: none; color: #19af8f;" href="" target="_self"><i class="fa-brands fa-x-twitter fa-2x"></i></a>
+                        <a style="text-decoration: none; color: #19af8f;" href="https://www.instagram.com/anuj_vishwakarma__0001/" target="_blank"><i class="fa-brands fa-square-instagram fa-2x"></i></a>
+                        <a style="text-decoration: none; color: #19af8f;" href="https://github.com/dashboard" target="_blank"><i class="fa-brands fa-github fa-2x"></i></a>
+                        <a style="text-decoration: none; color: #19af8f;" href="https://www.linkedin.com/in/anuj-vishwakarma-b5729437a/" target="_blank"><i class="fa-brands fa-linkedin fa-2x"></i></a>
+                    </div>
+                </div>
             </footer>
-          </div>
-         <!-- footer end -->
+        </div>
+        <!-- footer end -->
     </div>
 
     <script src="js/bootstrap.boundle.js"></script>
     <script src="js/script.js"></script>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['<i>Frontend</i> Developer', 'Web Designer','&amp; Django Developer',],
+      typeSpeed: 50,
+    });
+  </script>
 </body>
 
 </html>
